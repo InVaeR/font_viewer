@@ -14,7 +14,8 @@ def generate_html(fonts, default_sample=ENGLISH_PANG):
         "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
         "абвгдеёжзийклмнопрстуфхцчшщъыьэюя",
         "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ",
-        "1234567890  oO08 iIlL1 g9qCGQ  8%&  <([{}])>  .,;: ~-_=  +−×÷±∞≈",
+        "1234567890  oO08 iIlL1 g9qCGQ 8%&",
+        "<([{}])> .,;: ~-_= +−×÷±∞≈ AE => ff fi",
     ])
 
     style = """
@@ -255,13 +256,13 @@ def generate_html(fonts, default_sample=ENGLISH_PANG):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Гарнитура шрифтов</title>
+    <title>Просмотр шрифтов</title>
     {style}
 </head>
 <body>
     <div class="container">
         <header>
-            <h1>✨ Гарнитура шрифтов</h1>
+            <h1>Просмотр шрифтов</h1>
             <div class="subtitle">{len(fonts)} установленных семейств</div>
         </header>
         <div class="controls">
